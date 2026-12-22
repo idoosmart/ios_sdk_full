@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/FlutterPluginRegistrant.framework/FlutterPluginRegistrant</key>
 		<data>
-		h2+mcDuzLhMRjSqYATXhDE424co=
+		mtI7/cxSrnoab8FMWIg/naKgY+I=
 		</data>
 		<key>ios-arm64/FlutterPluginRegistrant.framework/Headers/FlutterPluginRegistrant-umbrella.h</key>
 		<data>
@@ -18,7 +18,7 @@
 		</data>
 		<key>ios-arm64/FlutterPluginRegistrant.framework/Info.plist</key>
 		<data>
-		HCv0H59462CXqcSnpRF6KikjpBw=
+		IvNuhZXIoMK9h81QZGWuPssd7oI=
 		</data>
 		<key>ios-arm64/FlutterPluginRegistrant.framework/Modules/module.modulemap</key>
 		<data>
@@ -26,7 +26,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/FlutterPluginRegistrant.framework/FlutterPluginRegistrant</key>
 		<data>
-		yg9WBimq9FoE61cyq1t2oD7wdrI=
+		qsbUMx9r0HCUwHI/4lkYouFLl+Q=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FlutterPluginRegistrant.framework/Headers/FlutterPluginRegistrant-umbrella.h</key>
 		<data>
@@ -38,7 +38,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/FlutterPluginRegistrant.framework/Info.plist</key>
 		<data>
-		LGhWHed15/mNFv2X8f4EDovK1lA=
+		OB17cZHGHmkwlLESJglm1BIBPWE=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FlutterPluginRegistrant.framework/Modules/module.modulemap</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/FlutterPluginRegistrant.framework/_CodeSignature/CodeDirectory</key>
 		<data>
-		XJf4FWUHl7iBJL7tOgIb/CZYWns=
+		2PiGLp//8S+OlqRGY7gSiilGdG8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FlutterPluginRegistrant.framework/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -54,11 +54,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/FlutterPluginRegistrant.framework/_CodeSignature/CodeRequirements-1</key>
 		<data>
-		5yvTXLoDCXucHUhc/qOWAeh1wpY=
+		MmbXh5LzGPSc1vPjq7/154lH1AU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FlutterPluginRegistrant.framework/_CodeSignature/CodeResources</key>
 		<data>
-		4XybV6NixG7gTtxOMkHnnZYjLik=
+		wJ5DUo7+wmHyBLw6xKwiDvf9vlw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FlutterPluginRegistrant.framework/_CodeSignature/CodeSignature</key>
 		<data>
@@ -71,11 +71,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			h2+mcDuzLhMRjSqYATXhDE424co=
+			mtI7/cxSrnoab8FMWIg/naKgY+I=
 			</data>
 			<key>hash2</key>
 			<data>
-			u9tcAw62LONA2kHpi4bXIUXU8ANQratx9G1EQIRxIUw=
+			JVq0iUbkegeFZyhXmKXAIM5DxauNj8xSIISOwiyBELw=
 			</data>
 		</dict>
 		<key>ios-arm64/FlutterPluginRegistrant.framework/Headers/FlutterPluginRegistrant-umbrella.h</key>
@@ -104,11 +104,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			HCv0H59462CXqcSnpRF6KikjpBw=
+			IvNuhZXIoMK9h81QZGWuPssd7oI=
 			</data>
 			<key>hash2</key>
 			<data>
-			MdwMVeaW69fz2lC7nKVlfCWBFXXkw45WlIdZLi8JcdE=
+			6XLpJ9w+z3561YO+4B9mhdkKsW6ksKuYxmGVClWLMwg=
 			</data>
 		</dict>
 		<key>ios-arm64/FlutterPluginRegistrant.framework/Modules/module.modulemap</key>
@@ -126,11 +126,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			yg9WBimq9FoE61cyq1t2oD7wdrI=
+			qsbUMx9r0HCUwHI/4lkYouFLl+Q=
 			</data>
 			<key>hash2</key>
 			<data>
-			SFdExmQbMnheyLxoj/YMAJnCi5cD7TerKgQByuTQQ6Y=
+			PMIjNYVJY02IqPpg3/R8huvLLjdvus7cWgRxR163Suo=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FlutterPluginRegistrant.framework/Headers/FlutterPluginRegistrant-umbrella.h</key>
@@ -159,11 +159,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			LGhWHed15/mNFv2X8f4EDovK1lA=
+			OB17cZHGHmkwlLESJglm1BIBPWE=
 			</data>
 			<key>hash2</key>
 			<data>
-			etV+fx9xe9U8mpXi4BnMRV3f8SSGGvIJlYf52EtrrLI=
+			xtWcp3ttvRO53iH7ktuQfT8nA3yAOlJCO30lSdJPsJo=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FlutterPluginRegistrant.framework/Modules/module.modulemap</key>
@@ -181,11 +181,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			XJf4FWUHl7iBJL7tOgIb/CZYWns=
+			2PiGLp//8S+OlqRGY7gSiilGdG8=
 			</data>
 			<key>hash2</key>
 			<data>
-			iOqGPs4QJxyMyzS+Ic0ZfFXsPRt9lt6u3CXb+9/KO6M=
+			8fawH+b9Uozje1GQhmXk9pRh3bviOQUfR2Qa0SiAdoc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FlutterPluginRegistrant.framework/_CodeSignature/CodeRequirements</key>
@@ -203,22 +203,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			5yvTXLoDCXucHUhc/qOWAeh1wpY=
+			MmbXh5LzGPSc1vPjq7/154lH1AU=
 			</data>
 			<key>hash2</key>
 			<data>
-			ujT/flD+ePIv4cCz/FGqoFn1BUhlLIPwYNGiZ7AHhNo=
+			1vIwgiCYSiJUvUfet4QfIFWP5z0pM+yHbdxGkC4koSY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FlutterPluginRegistrant.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			4XybV6NixG7gTtxOMkHnnZYjLik=
+			wJ5DUo7+wmHyBLw6xKwiDvf9vlw=
 			</data>
 			<key>hash2</key>
 			<data>
-			jlldLI0ZO6gygqETDou1quX09ODY3Pj3uHDZytkOJrY=
+			NM3zXkeRvZ7Xm0+3Zgn4HP0u/ovKN7Iq1Y62Ox8UnvA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FlutterPluginRegistrant.framework/_CodeSignature/CodeSignature</key>

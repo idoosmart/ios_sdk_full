@@ -14,7 +14,7 @@
 		</data>
 		<key>Headers/flutter_bluetooth-Swift.h</key>
 		<data>
-		7hk/VATXMzl3uQp+7Jhk2OIgRZc=
+		kSjsHEuQRpnuFZ0IgSpLrZZnSBo=
 		</data>
 		<key>Headers/flutter_bluetooth-umbrella.h</key>
 		<data>
@@ -22,55 +22,55 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		bZjz+PAuwuBR1NYYv8/ke4ma3kI=
+		UOYOsBdBsMs57yOLlqoK5KP/9yo=
 		</data>
 		<key>Modules/flutter_bluetooth.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		exzeIpA7dQXARDUvFzddXFuP0vI=
+		DksS6zwPGFXdhCEnrXHpmFbGjEg=
 		</data>
 		<key>Modules/flutter_bluetooth.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		5Pb9/XFoTwaagUyDd9L0PFLSyzE=
+		qSKKRpv7rKD56Z/wHP5h+0lov44=
 		</data>
 		<key>Modules/flutter_bluetooth.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		QDjS8kxunISc+OnJi1xy8SQ95mA=
+		EgHAy6n1C2jYXsTwkh0zLSta8sg=
 		</data>
 		<key>Modules/flutter_bluetooth.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		FgkqoKmTOtUw0kt4xdDPNq09Pvs=
+		6SECOLyS9T5PLdWzZIGT/Uu8Q5k=
 		</data>
 		<key>Modules/flutter_bluetooth.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		QYaQcR+sYghwSQjifXCGccn/OZU=
+		tf+oQmOSr2Y8jX4oLXtt1KLjCzk=
 		</data>
 		<key>Modules/flutter_bluetooth.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		FgkqoKmTOtUw0kt4xdDPNq09Pvs=
+		6SECOLyS9T5PLdWzZIGT/Uu8Q5k=
 		</data>
 		<key>Modules/flutter_bluetooth.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		hq0baLfPZIDaino2LzTiCnJfQxc=
+		mtTx1+9tvzxfEpgUPohpeAdzOVs=
 		</data>
 		<key>Modules/flutter_bluetooth.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		QDjS8kxunISc+OnJi1xy8SQ95mA=
+		EgHAy6n1C2jYXsTwkh0zLSta8sg=
 		</data>
 		<key>Modules/flutter_bluetooth.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		eZPp4Ve2kgwcvzJy6oQOpqL74q0=
+		jE8T423A+RFhzem4uMy1DZbbeM0=
 		</data>
 		<key>Modules/flutter_bluetooth.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		EnsQ/l8r1Y+HWS0DXspLvEUSz2E=
+		GFXMRQ+51PDp639+zZ8x7KAp/to=
 		</data>
 		<key>Modules/flutter_bluetooth.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		eZPp4Ve2kgwcvzJy6oQOpqL74q0=
+		jE8T423A+RFhzem4uMy1DZbbeM0=
 		</data>
 		<key>Modules/flutter_bluetooth.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		jXqXGOzwD07DKrXHahwLUdTVeX4=
+		Mx+Uu1azjl5oTqD1lDAMUAOpXCI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -78,7 +78,7 @@
 		</data>
 		<key>flutter_bluetooth.bundle/Info.plist</key>
 		<data>
-		qp9zMjVDfbG9r0dkO7aE3Set+WU=
+		L1997nVss1m1SrMZl5iA+9YKIWc=
 		</data>
 		<key>flutter_bluetooth.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -105,7 +105,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OR9w3+EPSV4T7AcBztrLC5pp9JQrWbG3/LVRLfQkvsA=
+			ujbLqeFjaLL64LPgCKXko8uDyJV605F3JVMohf7L7Zs=
 			</data>
 		</dict>
 		<key>Headers/flutter_bluetooth-umbrella.h</key>
@@ -119,84 +119,84 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xIsIItl6/jPdhC2nAuGrMCYELpefn7+OZGsWlzluXuM=
+			5mWoGdFo8gkDxxoDBFPaFb4K1W5FrN3/FQ0CLFZyWxw=
 			</data>
 		</dict>
 		<key>Modules/flutter_bluetooth.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cmMV+/QaMw9cvjmIuq0vcCROLyVUNzFZFuxsAq1XJH4=
+			OUhD5yOhWznP7U9ELSFw5933Cyqa7ktwmW4S7Wv6dUA=
 			</data>
 		</dict>
 		<key>Modules/flutter_bluetooth.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lbNp7vTRD0FohfAbPg667e1WSUONj5XvzqYs5jJtJc4=
+			116gy7Oa5Rae4rLMQdhBA/aEXwVP1eXIE2cA1/ueSAQ=
 			</data>
 		</dict>
 		<key>Modules/flutter_bluetooth.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kZ+GDOcnQSbiH/eNRsWqDW1+g8SNQ4dcwOwwcOiYTak=
+			ppWf6G9PwfuaX+YoqCclioCyCz7mBoFw0wgRLVnyXy4=
 			</data>
 		</dict>
 		<key>Modules/flutter_bluetooth.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Xwgm/FvKGrQyNjLtD7QY+B7r89tFKf9ARkDUr9zUk24=
+			pDUvsKYkyWxYlgy3qJKwLCbFQqZw+0wDhv/w0wbTNqU=
 			</data>
 		</dict>
 		<key>Modules/flutter_bluetooth.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kZ+GDOcnQSbiH/eNRsWqDW1+g8SNQ4dcwOwwcOiYTak=
+			ppWf6G9PwfuaX+YoqCclioCyCz7mBoFw0wgRLVnyXy4=
 			</data>
 		</dict>
 		<key>Modules/flutter_bluetooth.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hKjmvpz6wsdZz4HiRNesd0t678SobvaZroMHRH94adk=
+			ynv1/ieBudwlp0osDFF2LJ/41w0CVq64cpLyu4tc/Xc=
 			</data>
 		</dict>
 		<key>Modules/flutter_bluetooth.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lbNp7vTRD0FohfAbPg667e1WSUONj5XvzqYs5jJtJc4=
+			116gy7Oa5Rae4rLMQdhBA/aEXwVP1eXIE2cA1/ueSAQ=
 			</data>
 		</dict>
 		<key>Modules/flutter_bluetooth.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FR7OYzVY2855m1JuGjnFTa2GsS1DPQUGkPUwwMzpvDM=
+			8U0tLPSGu5r9uIL4uYu4IDgvaa+ToKctiC47CNJlBj8=
 			</data>
 		</dict>
 		<key>Modules/flutter_bluetooth.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qtb1uLh7U4SU9EoB7vEX5Nu2ooTuw1l74l0RljGLwGo=
+			Or1gKptQXjV/fL8New7/Beo++HyEZZG/CNJdPzgDEFo=
 			</data>
 		</dict>
 		<key>Modules/flutter_bluetooth.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FR7OYzVY2855m1JuGjnFTa2GsS1DPQUGkPUwwMzpvDM=
+			8U0tLPSGu5r9uIL4uYu4IDgvaa+ToKctiC47CNJlBj8=
 			</data>
 		</dict>
 		<key>Modules/flutter_bluetooth.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1x/Wc+LCDzkwksIWfVf1yu68Vdrr9EI9BCNnD+Mpfc8=
+			8bUCQhXBQk/QXORqnAEbpx//IsEeMLCfNqLod0nE3h0=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -210,7 +210,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			y8wsnGwUsGLWECutNwGYlijzWWj86gdPt2at1exRHpg=
+			UxSierK+4QeNesd+TVF6Ggrt1psitm+pYi062DIdCN4=
 			</data>
 		</dict>
 		<key>flutter_bluetooth.bundle/PrivacyInfo.xcprivacy</key>

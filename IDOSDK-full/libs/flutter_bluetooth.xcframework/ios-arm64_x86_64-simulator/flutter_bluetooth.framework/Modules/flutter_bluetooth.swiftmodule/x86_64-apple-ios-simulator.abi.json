@@ -1038,6 +1038,13 @@
                 "printedName": "Sendable",
                 "usr": "s:s8SendableP",
                 "mangledName": "$ss8SendableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "SendableMetatype",
+                "printedName": "SendableMetatype",
+                "usr": "s:s16SendableMetatypeP",
+                "mangledName": "$ss16SendableMetatypeP"
               }
             ]
           },
@@ -2131,12 +2138,12 @@
               {
                 "kind": "TypeNominal",
                 "name": "UnsafeMutablePointer",
-                "printedName": "Swift.UnsafeMutablePointer<_stdio.__sFILE>",
+                "printedName": "Swift.UnsafeMutablePointer<_DarwinFoundation2.__sFILE>",
                 "children": [
                   {
                     "kind": "TypeNominal",
                     "name": "__sFILE",
-                    "printedName": "_stdio.__sFILE",
+                    "printedName": "_DarwinFoundation2.__sFILE",
                     "usr": "c:@S@__sFILE"
                   }
                 ],
@@ -2161,12 +2168,12 @@
                   {
                     "kind": "TypeNominal",
                     "name": "UnsafeMutablePointer",
-                    "printedName": "Swift.UnsafeMutablePointer<_stdio.__sFILE>",
+                    "printedName": "Swift.UnsafeMutablePointer<_DarwinFoundation2.__sFILE>",
                     "children": [
                       {
                         "kind": "TypeNominal",
                         "name": "__sFILE",
-                        "printedName": "_stdio.__sFILE",
+                        "printedName": "_DarwinFoundation2.__sFILE",
                         "usr": "c:@S@__sFILE"
                       }
                     ],
@@ -2196,12 +2203,12 @@
                   {
                     "kind": "TypeNominal",
                     "name": "UnsafeMutablePointer",
-                    "printedName": "Swift.UnsafeMutablePointer<_stdio.__sFILE>",
+                    "printedName": "Swift.UnsafeMutablePointer<_DarwinFoundation2.__sFILE>",
                     "children": [
                       {
                         "kind": "TypeNominal",
                         "name": "__sFILE",
-                        "printedName": "_stdio.__sFILE",
+                        "printedName": "_DarwinFoundation2.__sFILE",
                         "usr": "c:@S@__sFILE"
                       }
                     ],
@@ -3971,36 +3978,28 @@
           },
           {
             "kind": "Var",
-            "name": "channel",
-            "printedName": "channel",
+            "name": "sessionPlugin",
+            "printedName": "sessionPlugin",
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Flutter.FlutterMethodChannel?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "FlutterMethodChannel",
-                    "printedName": "Flutter.FlutterMethodChannel",
-                    "usr": "c:objc(cs)FlutterMethodChannel"
-                  }
-                ],
-                "usr": "s:Sq"
+                "name": "WeakStorage",
+                "printedName": "flutter_bluetooth.SwiftFlutterBluetoothPlugin?"
               }
             ],
             "declKind": "Var",
-            "usr": "s:17flutter_bluetooth16BluetoothManagerC7channelSo20FlutterMethodChannelCSgvp",
-            "mangledName": "$s17flutter_bluetooth16BluetoothManagerC7channelSo20FlutterMethodChannelCSgvp",
+            "usr": "s:17flutter_bluetooth16BluetoothManagerC13sessionPluginAA012SwiftFluttercF0CSgvp",
+            "mangledName": "$s17flutter_bluetooth16BluetoothManagerC13sessionPluginAA012SwiftFluttercF0CSgvp",
             "moduleName": "flutter_bluetooth",
+            "isOpen": true,
             "declAttributes": [
               "HasInitialValue",
-              "Final",
               "HasStorage",
+              "ReferenceOwnership",
               "RawDocComment"
             ],
             "fixedbinaryorder": 6,
-            "isLet": true,
+            "ownership": 1,
             "hasStorage": true,
             "accessors": [
               {
@@ -4011,29 +4010,127 @@
                   {
                     "kind": "TypeNominal",
                     "name": "Optional",
-                    "printedName": "Flutter.FlutterMethodChannel?",
+                    "printedName": "flutter_bluetooth.SwiftFlutterBluetoothPlugin?",
                     "children": [
                       {
                         "kind": "TypeNominal",
-                        "name": "FlutterMethodChannel",
-                        "printedName": "Flutter.FlutterMethodChannel",
-                        "usr": "c:objc(cs)FlutterMethodChannel"
+                        "name": "SwiftFlutterBluetoothPlugin",
+                        "printedName": "flutter_bluetooth.SwiftFlutterBluetoothPlugin",
+                        "usr": "c:@M@flutter_bluetooth@objc(cs)SwiftFlutterBluetoothPlugin"
                       }
                     ],
                     "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:17flutter_bluetooth16BluetoothManagerC7channelSo20FlutterMethodChannelCSgvg",
-                "mangledName": "$s17flutter_bluetooth16BluetoothManagerC7channelSo20FlutterMethodChannelCSgvg",
+                "usr": "s:17flutter_bluetooth16BluetoothManagerC13sessionPluginAA012SwiftFluttercF0CSgvg",
+                "mangledName": "$s17flutter_bluetooth16BluetoothManagerC13sessionPluginAA012SwiftFluttercF0CSgvg",
                 "moduleName": "flutter_bluetooth",
                 "implicit": true,
-                "declAttributes": [
-                  "Final"
-                ],
+                "isOpen": true,
                 "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "flutter_bluetooth.SwiftFlutterBluetoothPlugin?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SwiftFlutterBluetoothPlugin",
+                        "printedName": "flutter_bluetooth.SwiftFlutterBluetoothPlugin",
+                        "usr": "c:@M@flutter_bluetooth@objc(cs)SwiftFlutterBluetoothPlugin"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17flutter_bluetooth16BluetoothManagerC13sessionPluginAA012SwiftFluttercF0CSgvs",
+                "mangledName": "$s17flutter_bluetooth16BluetoothManagerC13sessionPluginAA012SwiftFluttercF0CSgvs",
+                "moduleName": "flutter_bluetooth",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17flutter_bluetooth16BluetoothManagerC13sessionPluginAA012SwiftFluttercF0CSgvM",
+                "mangledName": "$s17flutter_bluetooth16BluetoothManagerC13sessionPluginAA012SwiftFluttercF0CSgvM",
+                "moduleName": "flutter_bluetooth",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
               }
             ]
+          },
+          {
+            "kind": "Function",
+            "name": "bindSession",
+            "printedName": "bindSession(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SwiftFlutterBluetoothPlugin",
+                "printedName": "flutter_bluetooth.SwiftFlutterBluetoothPlugin",
+                "usr": "c:@M@flutter_bluetooth@objc(cs)SwiftFlutterBluetoothPlugin"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17flutter_bluetooth16BluetoothManagerC11bindSessionyyAA012SwiftFlutterC6PluginCF",
+            "mangledName": "$s17flutter_bluetooth16BluetoothManagerC11bindSessionyyAA012SwiftFlutterC6PluginCF",
+            "moduleName": "flutter_bluetooth",
+            "isOpen": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "unbindSession",
+            "printedName": "unbindSession(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SwiftFlutterBluetoothPlugin",
+                "printedName": "flutter_bluetooth.SwiftFlutterBluetoothPlugin",
+                "usr": "c:@M@flutter_bluetooth@objc(cs)SwiftFlutterBluetoothPlugin"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17flutter_bluetooth16BluetoothManagerC13unbindSessionyyAA012SwiftFlutterC6PluginCF",
+            "mangledName": "$s17flutter_bluetooth16BluetoothManagerC13unbindSessionyyAA012SwiftFlutterC6PluginCF",
+            "moduleName": "flutter_bluetooth",
+            "isOpen": true,
+            "funcSelfKind": "NonMutating"
           },
           {
             "kind": "Var",
@@ -4533,6 +4630,46 @@
           },
           {
             "kind": "Var",
+            "name": "pendingMacByUuid",
+            "printedName": "pendingMacByUuid",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17flutter_bluetooth16BluetoothManagerC16pendingMacByUuid33_C436EED52490D618561DB9AFFF85669ELLSDyS2SGvp",
+            "mangledName": "$s17flutter_bluetooth16BluetoothManagerC16pendingMacByUuid33_C436EED52490D618561DB9AFFF85669ELLSDyS2SGvp",
+            "moduleName": "flutter_bluetooth",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "fixedbinaryorder": 19,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
             "name": "isIntercept",
             "printedName": "isIntercept",
             "children": [
@@ -4554,7 +4691,7 @@
               "AccessControl",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 19,
+            "fixedbinaryorder": 20,
             "hasStorage": true
           },
           {
@@ -4581,7 +4718,7 @@
               "AccessControl",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 20,
+            "fixedbinaryorder": 21,
             "isLet": true,
             "hasStorage": true
           },
@@ -4615,7 +4752,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 21,
+            "fixedbinaryorder": 22,
             "hasStorage": true
           },
           {
@@ -6353,55 +6490,6 @@
             "moduleName": "flutter_bluetooth",
             "isOpen": true,
             "objc_name": "centralManager:didDisconnectPeripheral:error:",
-            "declAttributes": [
-              "Dynamic",
-              "ObjC"
-            ],
-            "isFromExtension": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "centralManager",
-            "printedName": "centralManager(_:willRestoreState:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "CBCentralManager",
-                "printedName": "CoreBluetooth.CBCentralManager",
-                "usr": "c:objc(cs)CBCentralManager"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Dictionary",
-                "printedName": "[Swift.String : Any]",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "ProtocolComposition",
-                    "printedName": "Any"
-                  }
-                ],
-                "usr": "s:SD"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "c:@CM@flutter_bluetooth@objc(cs)BluetoothManager(im)centralManager:willRestoreState:",
-            "mangledName": "$s17flutter_bluetooth16BluetoothManagerC07centralD0_16willRestoreStateySo09CBCentralD0C_SDySSypGtF",
-            "moduleName": "flutter_bluetooth",
-            "isOpen": true,
-            "objc_name": "centralManager:willRestoreState:",
             "declAttributes": [
               "Dynamic",
               "ObjC"
@@ -31038,6 +31126,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
             "name": "BitwiseCopyable",
             "printedName": "BitwiseCopyable",
             "usr": "s:s15BitwiseCopyableP",
@@ -38272,35 +38367,27 @@
           },
           {
             "kind": "Var",
-            "name": "channel",
-            "printedName": "channel",
+            "name": "sessionPlugin",
+            "printedName": "sessionPlugin",
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Flutter.FlutterMethodChannel?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "FlutterMethodChannel",
-                    "printedName": "Flutter.FlutterMethodChannel",
-                    "usr": "c:objc(cs)FlutterMethodChannel"
-                  }
-                ],
-                "usr": "s:Sq"
+                "name": "WeakStorage",
+                "printedName": "flutter_bluetooth.SwiftFlutterBluetoothPlugin?"
               }
             ],
             "declKind": "Var",
-            "usr": "s:17flutter_bluetooth24IDOUpdateFirmwareManagerC7channelSo20FlutterMethodChannelCSgvp",
-            "mangledName": "$s17flutter_bluetooth24IDOUpdateFirmwareManagerC7channelSo20FlutterMethodChannelCSgvp",
+            "usr": "s:17flutter_bluetooth24IDOUpdateFirmwareManagerC13sessionPluginAA021SwiftFlutterBluetoothG0CSgvp",
+            "mangledName": "$s17flutter_bluetooth24IDOUpdateFirmwareManagerC13sessionPluginAA021SwiftFlutterBluetoothG0CSgvp",
             "moduleName": "flutter_bluetooth",
+            "isOpen": true,
             "declAttributes": [
               "HasInitialValue",
-              "Final",
-              "HasStorage"
+              "HasStorage",
+              "ReferenceOwnership"
             ],
             "fixedbinaryorder": 1,
-            "isLet": true,
+            "ownership": 1,
             "hasStorage": true,
             "accessors": [
               {
@@ -38311,29 +38398,127 @@
                   {
                     "kind": "TypeNominal",
                     "name": "Optional",
-                    "printedName": "Flutter.FlutterMethodChannel?",
+                    "printedName": "flutter_bluetooth.SwiftFlutterBluetoothPlugin?",
                     "children": [
                       {
                         "kind": "TypeNominal",
-                        "name": "FlutterMethodChannel",
-                        "printedName": "Flutter.FlutterMethodChannel",
-                        "usr": "c:objc(cs)FlutterMethodChannel"
+                        "name": "SwiftFlutterBluetoothPlugin",
+                        "printedName": "flutter_bluetooth.SwiftFlutterBluetoothPlugin",
+                        "usr": "c:@M@flutter_bluetooth@objc(cs)SwiftFlutterBluetoothPlugin"
                       }
                     ],
                     "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:17flutter_bluetooth24IDOUpdateFirmwareManagerC7channelSo20FlutterMethodChannelCSgvg",
-                "mangledName": "$s17flutter_bluetooth24IDOUpdateFirmwareManagerC7channelSo20FlutterMethodChannelCSgvg",
+                "usr": "s:17flutter_bluetooth24IDOUpdateFirmwareManagerC13sessionPluginAA021SwiftFlutterBluetoothG0CSgvg",
+                "mangledName": "$s17flutter_bluetooth24IDOUpdateFirmwareManagerC13sessionPluginAA021SwiftFlutterBluetoothG0CSgvg",
                 "moduleName": "flutter_bluetooth",
                 "implicit": true,
-                "declAttributes": [
-                  "Final"
-                ],
+                "isOpen": true,
                 "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "flutter_bluetooth.SwiftFlutterBluetoothPlugin?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SwiftFlutterBluetoothPlugin",
+                        "printedName": "flutter_bluetooth.SwiftFlutterBluetoothPlugin",
+                        "usr": "c:@M@flutter_bluetooth@objc(cs)SwiftFlutterBluetoothPlugin"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17flutter_bluetooth24IDOUpdateFirmwareManagerC13sessionPluginAA021SwiftFlutterBluetoothG0CSgvs",
+                "mangledName": "$s17flutter_bluetooth24IDOUpdateFirmwareManagerC13sessionPluginAA021SwiftFlutterBluetoothG0CSgvs",
+                "moduleName": "flutter_bluetooth",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17flutter_bluetooth24IDOUpdateFirmwareManagerC13sessionPluginAA021SwiftFlutterBluetoothG0CSgvM",
+                "mangledName": "$s17flutter_bluetooth24IDOUpdateFirmwareManagerC13sessionPluginAA021SwiftFlutterBluetoothG0CSgvM",
+                "moduleName": "flutter_bluetooth",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
               }
             ]
+          },
+          {
+            "kind": "Function",
+            "name": "bindSession",
+            "printedName": "bindSession(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SwiftFlutterBluetoothPlugin",
+                "printedName": "flutter_bluetooth.SwiftFlutterBluetoothPlugin",
+                "usr": "c:@M@flutter_bluetooth@objc(cs)SwiftFlutterBluetoothPlugin"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17flutter_bluetooth24IDOUpdateFirmwareManagerC11bindSessionyyAA27SwiftFlutterBluetoothPluginCF",
+            "mangledName": "$s17flutter_bluetooth24IDOUpdateFirmwareManagerC11bindSessionyyAA27SwiftFlutterBluetoothPluginCF",
+            "moduleName": "flutter_bluetooth",
+            "isOpen": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "unbindSession",
+            "printedName": "unbindSession(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SwiftFlutterBluetoothPlugin",
+                "printedName": "flutter_bluetooth.SwiftFlutterBluetoothPlugin",
+                "usr": "c:@M@flutter_bluetooth@objc(cs)SwiftFlutterBluetoothPlugin"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17flutter_bluetooth24IDOUpdateFirmwareManagerC13unbindSessionyyAA27SwiftFlutterBluetoothPluginCF",
+            "mangledName": "$s17flutter_bluetooth24IDOUpdateFirmwareManagerC13unbindSessionyyAA27SwiftFlutterBluetoothPluginCF",
+            "moduleName": "flutter_bluetooth",
+            "isOpen": true,
+            "funcSelfKind": "NonMutating"
           },
           {
             "kind": "Function",
@@ -65121,6 +65306,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
             "name": "RawRepresentable",
             "printedName": "RawRepresentable",
             "children": [
@@ -68946,6 +69138,130 @@
             "hasStorage": true
           },
           {
+            "kind": "Var",
+            "name": "coreKeychain",
+            "printedName": "coreKeychain",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Keychain",
+                "printedName": "flutter_bluetooth.Keychain",
+                "usr": "s:17flutter_bluetooth8KeychainC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17flutter_bluetooth9LocalScanC12coreKeychain33_8680BDB3C1EADE65D6C71B417113B81ELLAA0F0Cvp",
+            "mangledName": "$s17flutter_bluetooth9LocalScanC12coreKeychain33_8680BDB3C1EADE65D6C71B417113B81ELLAA0F0Cvp",
+            "moduleName": "flutter_bluetooth",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 3,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "userDefaultsBackupKey",
+            "printedName": "userDefaultsBackupKey",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17flutter_bluetooth9LocalScanC21userDefaultsBackupKey33_8680BDB3C1EADE65D6C71B417113B81ELLSSvp",
+            "mangledName": "$s17flutter_bluetooth9LocalScanC21userDefaultsBackupKey33_8680BDB3C1EADE65D6C71B417113B81ELLSSvp",
+            "moduleName": "flutter_bluetooth",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 4,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "lock",
+            "printedName": "lock",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "NSLock",
+                "printedName": "Foundation.NSLock",
+                "usr": "c:objc(cs)NSLock"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17flutter_bluetooth9LocalScanC4lock33_8680BDB3C1EADE65D6C71B417113B81ELLSo6NSLockCvp",
+            "mangledName": "$s17flutter_bluetooth9LocalScanC4lock33_8680BDB3C1EADE65D6C71B417113B81ELLSo6NSLockCvp",
+            "moduleName": "flutter_bluetooth",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 5,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "pendingKeychainHeal",
+            "printedName": "pendingKeychainHeal",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17flutter_bluetooth9LocalScanC19pendingKeychainHeal33_8680BDB3C1EADE65D6C71B417113B81ELLSbvp",
+            "mangledName": "$s17flutter_bluetooth9LocalScanC19pendingKeychainHeal33_8680BDB3C1EADE65D6C71B417113B81ELLSbvp",
+            "moduleName": "flutter_bluetooth",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 6,
+            "hasStorage": true
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LocalScan",
+                "printedName": "flutter_bluetooth.LocalScan",
+                "usr": "s:17flutter_bluetooth9LocalScanC"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:17flutter_bluetooth9LocalScanCACycfc",
+            "mangledName": "$s17flutter_bluetooth9LocalScanCACycfc",
+            "moduleName": "flutter_bluetooth",
+            "init_kind": "Designated"
+          },
+          {
             "kind": "Function",
             "name": "findSystemList",
             "printedName": "findSystemList(_:)",
@@ -69021,6 +69337,50 @@
             "declKind": "Func",
             "usr": "s:17flutter_bluetooth9LocalScanC19getKeychainUuidListSay10Foundation4UUIDVGyF",
             "mangledName": "$s17flutter_bluetooth9LocalScanC19getKeychainUuidListSay10Foundation4UUIDVGyF",
+            "moduleName": "flutter_bluetooth",
+            "isOpen": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getCandidateUuids",
+            "printedName": "getCandidateUuids(mac:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Foundation.UUID]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UUID",
+                    "printedName": "Foundation.UUID",
+                    "usr": "s:10Foundation4UUIDV"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17flutter_bluetooth9LocalScanC17getCandidateUuids3macSay10Foundation4UUIDVGSSSg_tF",
+            "mangledName": "$s17flutter_bluetooth9LocalScanC17getCandidateUuids3macSay10Foundation4UUIDVGSSSg_tF",
             "moduleName": "flutter_bluetooth",
             "isOpen": true,
             "declAttributes": [
@@ -69207,6 +69567,39 @@
           },
           {
             "kind": "Function",
+            "name": "saveMapping",
+            "printedName": "saveMapping(uuid:macAddress:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17flutter_bluetooth9LocalScanC11saveMapping4uuid10macAddressySS_SStF",
+            "mangledName": "$s17flutter_bluetooth9LocalScanC11saveMapping4uuid10macAddressySS_SStF",
+            "moduleName": "flutter_bluetooth",
+            "isOpen": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "save",
             "printedName": "save()",
             "children": [
@@ -69285,25 +69678,6 @@
             "moduleName": "flutter_bluetooth",
             "isOpen": true,
             "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "LocalScan",
-                "printedName": "flutter_bluetooth.LocalScan",
-                "usr": "s:17flutter_bluetooth9LocalScanC"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "s:17flutter_bluetooth9LocalScanCACycfc",
-            "mangledName": "$s17flutter_bluetooth9LocalScanCACycfc",
-            "moduleName": "flutter_bluetooth",
-            "implicit": true,
-            "init_kind": "Designated"
           }
         ],
         "declKind": "Class",
@@ -81884,56 +82258,6 @@
         "children": [
           {
             "kind": "Var",
-            "name": "instance",
-            "printedName": "instance",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "SwiftFlutterBluetoothPlugin",
-                "printedName": "flutter_bluetooth.SwiftFlutterBluetoothPlugin",
-                "usr": "c:@M@flutter_bluetooth@objc(cs)SwiftFlutterBluetoothPlugin"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC8instanceACvpZ",
-            "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC8instanceACvpZ",
-            "moduleName": "flutter_bluetooth",
-            "static": true,
-            "declAttributes": [
-              "HasInitialValue",
-              "Final",
-              "HasStorage"
-            ],
-            "isLet": true,
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "SwiftFlutterBluetoothPlugin",
-                    "printedName": "flutter_bluetooth.SwiftFlutterBluetoothPlugin",
-                    "usr": "c:@M@flutter_bluetooth@objc(cs)SwiftFlutterBluetoothPlugin"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC8instanceACvgZ",
-                "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC8instanceACvgZ",
-                "moduleName": "flutter_bluetooth",
-                "static": true,
-                "implicit": true,
-                "declAttributes": [
-                  "Final"
-                ],
-                "accessorKind": "get"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
             "name": "channel",
             "printedName": "channel",
             "children": [
@@ -81953,13 +82277,12 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC7channelSo0D13MethodChannelCSgvpZ",
-            "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC7channelSo0D13MethodChannelCSgvpZ",
+            "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC7channelSo0D13MethodChannelCSgvp",
+            "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC7channelSo0D13MethodChannelCSgvp",
             "moduleName": "flutter_bluetooth",
-            "static": true,
+            "isOpen": true,
             "declAttributes": [
               "HasInitialValue",
-              "Final",
               "HasStorage"
             ],
             "hasStorage": true,
@@ -81985,14 +82308,11 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC7channelSo0D13MethodChannelCSgvgZ",
-                "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC7channelSo0D13MethodChannelCSgvgZ",
+                "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC7channelSo0D13MethodChannelCSgvg",
+                "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC7channelSo0D13MethodChannelCSgvg",
                 "moduleName": "flutter_bluetooth",
-                "static": true,
                 "implicit": true,
-                "declAttributes": [
-                  "Final"
-                ],
+                "isOpen": true,
                 "accessorKind": "get"
               },
               {
@@ -82021,14 +82341,11 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC7channelSo0D13MethodChannelCSgvsZ",
-                "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC7channelSo0D13MethodChannelCSgvsZ",
+                "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC7channelSo0D13MethodChannelCSgvs",
+                "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC7channelSo0D13MethodChannelCSgvs",
                 "moduleName": "flutter_bluetooth",
-                "static": true,
                 "implicit": true,
-                "declAttributes": [
-                  "Final"
-                ],
+                "isOpen": true,
                 "accessorKind": "set"
               },
               {
@@ -82043,14 +82360,11 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC7channelSo0D13MethodChannelCSgvMZ",
-                "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC7channelSo0D13MethodChannelCSgvMZ",
+                "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC7channelSo0D13MethodChannelCSgvM",
+                "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC7channelSo0D13MethodChannelCSgvM",
                 "moduleName": "flutter_bluetooth",
-                "static": true,
                 "implicit": true,
-                "declAttributes": [
-                  "Final"
-                ],
+                "isOpen": true,
                 "accessorKind": "_modify"
               }
             ]
@@ -82076,13 +82390,12 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC16bindStateChannelSo0d12BasicMessageI0CSgvpZ",
-            "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC16bindStateChannelSo0d12BasicMessageI0CSgvpZ",
+            "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC16bindStateChannelSo0d12BasicMessageI0CSgvp",
+            "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC16bindStateChannelSo0d12BasicMessageI0CSgvp",
             "moduleName": "flutter_bluetooth",
-            "static": true,
+            "isOpen": true,
             "declAttributes": [
               "HasInitialValue",
-              "Final",
               "HasStorage"
             ],
             "hasStorage": true,
@@ -82108,14 +82421,11 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC16bindStateChannelSo0d12BasicMessageI0CSgvgZ",
-                "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC16bindStateChannelSo0d12BasicMessageI0CSgvgZ",
+                "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC16bindStateChannelSo0d12BasicMessageI0CSgvg",
+                "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC16bindStateChannelSo0d12BasicMessageI0CSgvg",
                 "moduleName": "flutter_bluetooth",
-                "static": true,
                 "implicit": true,
-                "declAttributes": [
-                  "Final"
-                ],
+                "isOpen": true,
                 "accessorKind": "get"
               },
               {
@@ -82144,14 +82454,11 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC16bindStateChannelSo0d12BasicMessageI0CSgvsZ",
-                "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC16bindStateChannelSo0d12BasicMessageI0CSgvsZ",
+                "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC16bindStateChannelSo0d12BasicMessageI0CSgvs",
+                "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC16bindStateChannelSo0d12BasicMessageI0CSgvs",
                 "moduleName": "flutter_bluetooth",
-                "static": true,
                 "implicit": true,
-                "declAttributes": [
-                  "Final"
-                ],
+                "isOpen": true,
                 "accessorKind": "set"
               },
               {
@@ -82166,14 +82473,11 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC16bindStateChannelSo0d12BasicMessageI0CSgvMZ",
-                "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC16bindStateChannelSo0d12BasicMessageI0CSgvMZ",
+                "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC16bindStateChannelSo0d12BasicMessageI0CSgvM",
+                "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC16bindStateChannelSo0d12BasicMessageI0CSgvM",
                 "moduleName": "flutter_bluetooth",
-                "static": true,
                 "implicit": true,
-                "declAttributes": [
-                  "Final"
-                ],
+                "isOpen": true,
                 "accessorKind": "_modify"
               }
             ]
@@ -82199,13 +82503,12 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC12eventChannelSo0d5EventH0CSgvpZ",
-            "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC12eventChannelSo0d5EventH0CSgvpZ",
+            "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC12eventChannelSo0d5EventH0CSgvp",
+            "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC12eventChannelSo0d5EventH0CSgvp",
             "moduleName": "flutter_bluetooth",
-            "static": true,
+            "isOpen": true,
             "declAttributes": [
               "HasInitialValue",
-              "Final",
               "HasStorage"
             ],
             "hasStorage": true,
@@ -82231,14 +82534,11 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC12eventChannelSo0d5EventH0CSgvgZ",
-                "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC12eventChannelSo0d5EventH0CSgvgZ",
+                "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC12eventChannelSo0d5EventH0CSgvg",
+                "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC12eventChannelSo0d5EventH0CSgvg",
                 "moduleName": "flutter_bluetooth",
-                "static": true,
                 "implicit": true,
-                "declAttributes": [
-                  "Final"
-                ],
+                "isOpen": true,
                 "accessorKind": "get"
               },
               {
@@ -82267,14 +82567,11 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC12eventChannelSo0d5EventH0CSgvsZ",
-                "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC12eventChannelSo0d5EventH0CSgvsZ",
+                "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC12eventChannelSo0d5EventH0CSgvs",
+                "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC12eventChannelSo0d5EventH0CSgvs",
                 "moduleName": "flutter_bluetooth",
-                "static": true,
                 "implicit": true,
-                "declAttributes": [
-                  "Final"
-                ],
+                "isOpen": true,
                 "accessorKind": "set"
               },
               {
@@ -82289,14 +82586,11 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC12eventChannelSo0d5EventH0CSgvMZ",
-                "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC12eventChannelSo0d5EventH0CSgvMZ",
+                "usr": "s:17flutter_bluetooth27SwiftFlutterBluetoothPluginC12eventChannelSo0d5EventH0CSgvM",
+                "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC12eventChannelSo0d5EventH0CSgvM",
                 "moduleName": "flutter_bluetooth",
-                "static": true,
                 "implicit": true,
-                "declAttributes": [
-                  "Final"
-                ],
+                "isOpen": true,
                 "accessorKind": "_modify"
               }
             ]
@@ -82496,6 +82790,35 @@
             "objc_name": "registerWithRegistrar:",
             "declAttributes": [
               "Final",
+              "ObjC",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "detachFromEngine",
+            "printedName": "detachFromEngine(for:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "FlutterPluginRegistrar",
+                "printedName": "any Flutter.FlutterPluginRegistrar",
+                "usr": "c:objc(pl)FlutterPluginRegistrar"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@flutter_bluetooth@objc(cs)SwiftFlutterBluetoothPlugin(im)detachFromEngineForRegistrar:",
+            "mangledName": "$s17flutter_bluetooth27SwiftFlutterBluetoothPluginC16detachFromEngine3forySo0dF9Registrar_p_tF",
+            "moduleName": "flutter_bluetooth",
+            "isOpen": true,
+            "objc_name": "detachFromEngineForRegistrar:",
+            "declAttributes": [
               "ObjC",
               "AccessControl"
             ],
@@ -82781,6 +83104,7 @@
         "isOpen": true,
         "declAttributes": [
           "AccessControl",
+          "RawDocComment",
           "ObjC"
         ],
         "superclassUsr": "c:objc(cs)NSObject",
@@ -83094,6 +83418,13 @@
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
           },
           {
             "kind": "Conformance",
@@ -83739,6 +84070,13 @@
               },
               {
                 "kind": "Conformance",
+                "name": "SendableMetatype",
+                "printedName": "SendableMetatype",
+                "usr": "s:s16SendableMetatypeP",
+                "mangledName": "$ss16SendableMetatypeP"
+              },
+              {
+                "kind": "Conformance",
                 "name": "BitwiseCopyable",
                 "printedName": "BitwiseCopyable",
                 "usr": "s:s15BitwiseCopyableP",
@@ -84277,6 +84615,13 @@
               },
               {
                 "kind": "Conformance",
+                "name": "SendableMetatype",
+                "printedName": "SendableMetatype",
+                "usr": "s:s16SendableMetatypeP",
+                "mangledName": "$ss16SendableMetatypeP"
+              },
+              {
+                "kind": "Conformance",
                 "name": "BitwiseCopyable",
                 "printedName": "BitwiseCopyable",
                 "usr": "s:s15BitwiseCopyableP",
@@ -84331,12 +84676,12 @@
               {
                 "kind": "TypeNominal",
                 "name": "UnsafeMutablePointer",
-                "printedName": "Swift.UnsafeMutablePointer<_stdio.__sFILE>",
+                "printedName": "Swift.UnsafeMutablePointer<_DarwinFoundation2.__sFILE>",
                 "children": [
                   {
                     "kind": "TypeNominal",
                     "name": "__sFILE",
-                    "printedName": "_stdio.__sFILE",
+                    "printedName": "_DarwinFoundation2.__sFILE",
                     "usr": "c:@S@__sFILE"
                   }
                 ],
@@ -84475,12 +84820,12 @@
               {
                 "kind": "TypeNominal",
                 "name": "UnsafeMutablePointer",
-                "printedName": "Swift.UnsafeMutablePointer<_stdio.__sFILE>",
+                "printedName": "Swift.UnsafeMutablePointer<_DarwinFoundation2.__sFILE>",
                 "children": [
                   {
                     "kind": "TypeNominal",
                     "name": "__sFILE",
-                    "printedName": "_stdio.__sFILE",
+                    "printedName": "_DarwinFoundation2.__sFILE",
                     "usr": "c:@S@__sFILE"
                   }
                 ],
@@ -84516,12 +84861,12 @@
               {
                 "kind": "TypeNominal",
                 "name": "UnsafeMutablePointer",
-                "printedName": "Swift.UnsafeMutablePointer<_stdio.__sFILE>",
+                "printedName": "Swift.UnsafeMutablePointer<_DarwinFoundation2.__sFILE>",
                 "children": [
                   {
                     "kind": "TypeNominal",
                     "name": "__sFILE",
-                    "printedName": "_stdio.__sFILE",
+                    "printedName": "_DarwinFoundation2.__sFILE",
                     "usr": "c:@S@__sFILE"
                   }
                 ],
@@ -84722,6 +85067,7 @@
         "intro_tvOS": "9.0",
         "intro_watchOS": "2.0",
         "declAttributes": [
+          "AddressableForDependencies",
           "Frozen",
           "Available",
           "Available",
@@ -85087,6 +85433,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Sequence",
             "printedName": "Sequence",
             "children": [
@@ -85143,6 +85496,41 @@
           },
           {
             "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomReflectable",
+            "printedName": "CustomReflectable",
+            "usr": "s:s17CustomReflectableP",
+            "mangledName": "$ss17CustomReflectableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
             "name": "ReferenceConvertible",
             "printedName": "ReferenceConvertible",
             "children": [
@@ -85187,38 +85575,32 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomReflectable",
-            "printedName": "CustomReflectable",
-            "usr": "s:s17CustomReflectableP",
-            "mangledName": "$ss17CustomReflectableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Decodable",
-            "printedName": "Decodable",
-            "usr": "s:Se",
-            "mangledName": "$sSe"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Encodable",
-            "printedName": "Encodable",
-            "usr": "s:SE",
-            "mangledName": "$sSE"
+            "name": "Transferable",
+            "printedName": "Transferable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Representation",
+                "printedName": "Representation",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OpaqueTypeArchetype",
+                    "printedName": "some CoreTransferable.TransferRepresentation",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TransferRepresentation",
+                        "printedName": "CoreTransferable.TransferRepresentation",
+                        "usr": "s:16CoreTransferable22TransferRepresentationP"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "usr": "s:16CoreTransferable0B0P",
+            "mangledName": "$s16CoreTransferable0B0P"
           }
         ]
       },
@@ -85465,6 +85847,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
             "name": "SIMDScalar",
             "printedName": "SIMDScalar",
             "children": [
@@ -85613,6 +86002,28 @@
             ],
             "usr": "s:s21_ObjectiveCBridgeableP",
             "mangledName": "$ss21_ObjectiveCBridgeableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_FormatSpecifiable",
+            "printedName": "_FormatSpecifiable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "_Arg",
+                "printedName": "_Arg",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UInt32",
+                    "printedName": "Swift.UInt32",
+                    "usr": "s:s6UInt32V"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI18_FormatSpecifiableP",
+            "mangledName": "$s7SwiftUI18_FormatSpecifiableP"
           }
         ]
       },
@@ -85859,6 +86270,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
             "name": "SIMDScalar",
             "printedName": "SIMDScalar",
             "children": [
@@ -86007,6 +86425,28 @@
             ],
             "usr": "s:s21_ObjectiveCBridgeableP",
             "mangledName": "$ss21_ObjectiveCBridgeableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_FormatSpecifiable",
+            "printedName": "_FormatSpecifiable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "_Arg",
+                "printedName": "_Arg",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UInt32",
+                    "printedName": "Swift.UInt32",
+                    "usr": "s:s6UInt32V"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI18_FormatSpecifiableP",
+            "mangledName": "$s7SwiftUI18_FormatSpecifiableP"
           }
         ]
       },
@@ -86246,6 +86686,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
             "name": "SIMDScalar",
             "printedName": "SIMDScalar",
             "children": [
@@ -86394,6 +86841,28 @@
             ],
             "usr": "s:s21_ObjectiveCBridgeableP",
             "mangledName": "$ss21_ObjectiveCBridgeableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_FormatSpecifiable",
+            "printedName": "_FormatSpecifiable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "_Arg",
+                "printedName": "_Arg",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UInt32",
+                    "printedName": "Swift.UInt32",
+                    "usr": "s:s6UInt32V"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI18_FormatSpecifiableP",
+            "mangledName": "$s7SwiftUI18_FormatSpecifiableP"
           }
         ]
       },
@@ -86654,6 +87123,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
             "name": "SIMDScalar",
             "printedName": "SIMDScalar",
             "children": [
@@ -86802,6 +87278,28 @@
             ],
             "usr": "s:s21_ObjectiveCBridgeableP",
             "mangledName": "$ss21_ObjectiveCBridgeableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_FormatSpecifiable",
+            "printedName": "_FormatSpecifiable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "_Arg",
+                "printedName": "_Arg",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int64",
+                    "printedName": "Swift.Int64",
+                    "usr": "s:s5Int64V"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI18_FormatSpecifiableP",
+            "mangledName": "$s7SwiftUI18_FormatSpecifiableP"
           }
         ]
       },
@@ -87097,6 +87595,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Strideable",
             "printedName": "Strideable",
             "children": [
@@ -87274,6 +87779,35 @@
             ],
             "usr": "s:s21_ObjectiveCBridgeableP",
             "mangledName": "$ss21_ObjectiveCBridgeableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_FormatSpecifiable",
+            "printedName": "_FormatSpecifiable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "_Arg",
+                "printedName": "_Arg",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI18_FormatSpecifiableP",
+            "mangledName": "$s7SwiftUI18_FormatSpecifiableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "VectorArithmetic",
+            "printedName": "VectorArithmetic",
+            "usr": "s:7SwiftUI16VectorArithmeticP",
+            "mangledName": "$s7SwiftUI16VectorArithmeticP"
           }
         ]
       },
@@ -87599,6 +88133,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Strideable",
             "printedName": "Strideable",
             "children": [
@@ -87776,6 +88317,57 @@
             ],
             "usr": "s:s21_ObjectiveCBridgeableP",
             "mangledName": "$ss21_ObjectiveCBridgeableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_FormatSpecifiable",
+            "printedName": "_FormatSpecifiable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "_Arg",
+                "printedName": "_Arg",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI18_FormatSpecifiableP",
+            "mangledName": "$s7SwiftUI18_FormatSpecifiableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "VectorArithmetic",
+            "printedName": "VectorArithmetic",
+            "usr": "s:7SwiftUI16VectorArithmeticP",
+            "mangledName": "$s7SwiftUI16VectorArithmeticP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Animatable",
+            "printedName": "Animatable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AnimatableData",
+                "printedName": "AnimatableData",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI10AnimatableP",
+            "mangledName": "$s7SwiftUI10AnimatableP"
           }
         ]
       },
@@ -88003,6 +88595,13 @@
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
           },
           {
             "kind": "Conformance",
@@ -88452,6 +89051,35 @@
             "printedName": "CVarArg",
             "usr": "s:s7CVarArgP",
             "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Transferable",
+            "printedName": "Transferable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Representation",
+                "printedName": "Representation",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OpaqueTypeArchetype",
+                    "printedName": "some CoreTransferable.TransferRepresentation",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TransferRepresentation",
+                        "printedName": "CoreTransferable.TransferRepresentation",
+                        "usr": "s:16CoreTransferable22TransferRepresentationP"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "usr": "s:16CoreTransferable0B0P",
+            "mangledName": "$s16CoreTransferable0B0P"
           }
         ]
       },
@@ -89160,6 +89788,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
@@ -89352,6 +89987,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
@@ -89449,6 +90091,35 @@
             "printedName": "_ExpressibleByFileReferenceLiteral",
             "usr": "s:s34_ExpressibleByFileReferenceLiteralP",
             "mangledName": "$ss34_ExpressibleByFileReferenceLiteralP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Transferable",
+            "printedName": "Transferable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Representation",
+                "printedName": "Representation",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OpaqueTypeArchetype",
+                    "printedName": "some CoreTransferable.TransferRepresentation",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TransferRepresentation",
+                        "printedName": "CoreTransferable.TransferRepresentation",
+                        "usr": "s:16CoreTransferable22TransferRepresentationP"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "usr": "s:16CoreTransferable0B0P",
+            "mangledName": "$s16CoreTransferable0B0P"
           }
         ]
       },
@@ -89926,6 +90597,13 @@
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
           },
           {
             "kind": "Conformance",
@@ -90522,6 +91200,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Encodable",
             "printedName": "Encodable",
             "usr": "s:SE",
@@ -90543,32 +91228,48 @@
           },
           {
             "kind": "Conformance",
-            "name": "_ObjectiveCBridgeable",
-            "printedName": "_ObjectiveCBridgeable",
+            "name": "DataProtocol",
+            "printedName": "DataProtocol",
             "children": [
               {
                 "kind": "TypeWitness",
-                "name": "_ObjectiveCType",
-                "printedName": "_ObjectiveCType",
+                "name": "Regions",
+                "printedName": "Regions",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "NSArray",
-                    "printedName": "Foundation.NSArray",
-                    "usr": "c:objc(cs)NSArray"
+                    "name": "CollectionOfOne",
+                    "printedName": "Swift.CollectionOfOne<[Swift.UInt8]>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[Swift.UInt8]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "UInt8",
+                            "printedName": "Swift.UInt8",
+                            "usr": "s:s5UInt8V"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:s15CollectionOfOneV"
                   }
                 ]
               }
             ],
-            "usr": "s:s21_ObjectiveCBridgeableP",
-            "mangledName": "$ss21_ObjectiveCBridgeableP"
+            "usr": "s:10Foundation12DataProtocolP",
+            "mangledName": "$s10Foundation12DataProtocolP"
           },
           {
             "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "MutableDataProtocol",
+            "printedName": "MutableDataProtocol",
+            "usr": "s:10Foundation19MutableDataProtocolP",
+            "mangledName": "$s10Foundation19MutableDataProtocolP"
           },
           {
             "kind": "Conformance",
@@ -90621,48 +91322,46 @@
           },
           {
             "kind": "Conformance",
-            "name": "DataProtocol",
-            "printedName": "DataProtocol",
+            "name": "_ObjectiveCBridgeable",
+            "printedName": "_ObjectiveCBridgeable",
             "children": [
               {
                 "kind": "TypeWitness",
-                "name": "Regions",
-                "printedName": "Regions",
+                "name": "_ObjectiveCType",
+                "printedName": "_ObjectiveCType",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "CollectionOfOne",
-                    "printedName": "Swift.CollectionOfOne<[Swift.UInt8]>",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "Array",
-                        "printedName": "[Swift.UInt8]",
-                        "children": [
-                          {
-                            "kind": "TypeNominal",
-                            "name": "UInt8",
-                            "printedName": "Swift.UInt8",
-                            "usr": "s:s5UInt8V"
-                          }
-                        ],
-                        "usr": "s:Sa"
-                      }
-                    ],
-                    "usr": "s:s15CollectionOfOneV"
+                    "name": "NSArray",
+                    "printedName": "Foundation.NSArray",
+                    "usr": "c:objc(cs)NSArray"
                   }
                 ]
               }
             ],
-            "usr": "s:10Foundation12DataProtocolP",
-            "mangledName": "$s10Foundation12DataProtocolP"
+            "usr": "s:s21_ObjectiveCBridgeableP",
+            "mangledName": "$ss21_ObjectiveCBridgeableP"
           },
           {
             "kind": "Conformance",
-            "name": "MutableDataProtocol",
-            "printedName": "MutableDataProtocol",
-            "usr": "s:10Foundation19MutableDataProtocolP",
-            "mangledName": "$s10Foundation19MutableDataProtocolP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Content",
+            "printedName": "Content",
+            "usr": "s:So17CMSampleBufferRefa9CoreMediaE7ContentP",
+            "mangledName": "$sSo17CMSampleBufferRefa9CoreMediaE7ContentP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ContentWithFormatDescription",
+            "printedName": "ContentWithFormatDescription",
+            "usr": "s:So17CMSampleBufferRefa9CoreMediaE28ContentWithFormatDescriptionP",
+            "mangledName": "$sSo17CMSampleBufferRefa9CoreMediaE28ContentWithFormatDescriptionP"
           }
         ]
       },
@@ -90769,6 +91468,13 @@
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       }
@@ -90904,176 +91610,169 @@
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
-      "kind": "BooleanLiteral",
-      "offset": 349,
-      "length": 4,
-      "value": "true"
-    },
-    {
-      "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
-      "kind": "StringLiteral",
-      "offset": 412,
-      "length": 36,
-      "value": "\"IDOBluetoothStrapRestoreIdentifier\""
-    },
-    {
-      "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 634,
+      "offset": 426,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 688,
+      "offset": 480,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 714,
+      "offset": 506,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
       "kind": "Dictionary",
-      "offset": 794,
+      "offset": 586,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
       "kind": "Array",
-      "offset": 882,
+      "offset": 674,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
       "kind": "Array",
-      "offset": 1205,
+      "offset": 1670,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
       "kind": "FloatLiteral",
-      "offset": 1358,
+      "offset": 1823,
       "length": 4,
       "value": "0.01"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 1400,
+      "offset": 1865,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 1465,
+      "offset": 1930,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 1536,
+      "offset": 2001,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 1604,
+      "offset": 2069,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 1677,
+      "offset": 2142,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 1754,
+      "offset": 2219,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 1835,
+      "offset": 2300,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
+      "kind": "Dictionary",
+      "offset": 2390,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 1903,
+      "offset": 2459,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
       "kind": "FloatLiteral",
-      "offset": 2005,
+      "offset": 2561,
       "length": 4,
       "value": "30.0"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 3110,
+      "offset": 3666,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 3145,
+      "offset": 3701,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 3178,
+      "offset": 3734,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 3224,
+      "offset": 3780,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 3305,
+      "offset": 3861,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 3410,
+      "offset": 3966,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Manager\/BluetoothManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 3470,
+      "offset": 4026,
       "length": 1,
       "value": "0"
     },
@@ -95259,9 +95958,37 @@
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Tool\/LocalScan.swift",
       "kind": "StringLiteral",
-      "offset": 330,
+      "offset": 331,
       "length": 15,
       "value": "\"BluetoothUUID\""
+    },
+    {
+      "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Tool\/LocalScan.swift",
+      "kind": "StringLiteral",
+      "offset": 407,
+      "length": 12,
+      "value": "\"IDOBleCore\""
+    },
+    {
+      "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Tool\/LocalScan.swift",
+      "kind": "StringLiteral",
+      "offset": 461,
+      "length": 36,
+      "value": "\"kIDO_LocalScan_UUID_MAC_Map_Backup\""
+    },
+    {
+      "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Tool\/LocalScan.swift",
+      "kind": "BooleanLiteral",
+      "offset": 568,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Tool\/LocalScan.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2686,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/iOSDFULibrary\/Utilities\/Logging\/LoggerDelegate.swift",
@@ -95703,6 +96430,27 @@
       "offset": 206,
       "length": 1,
       "value": "0"
+    },
+    {
+      "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Plugin\/SwiftFlutterBluetoothPlugin.swift",
+      "kind": "IntegerLiteral",
+      "offset": 302,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Plugin\/SwiftFlutterBluetoothPlugin.swift",
+      "kind": "IntegerLiteral",
+      "offset": 338,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/bluetooth_sdk\/ios\/Classes\/Plugin\/SwiftFlutterBluetoothPlugin.swift",
+      "kind": "StringLiteral",
+      "offset": 378,
+      "length": 2,
+      "value": "\"\""
     }
   ]
 }

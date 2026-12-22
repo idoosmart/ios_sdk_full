@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.0.3 effective-5.10 (swiftlang-6.0.3.1.10 clang-1600.0.30.1)
-// swift-module-flags: -target x86_64-apple-ios12.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -Onone -enable-bare-slash-regex -module-name flutter_bluetooth
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface
+// swift-compiler-version: Apple Swift version 6.2.4 effective-5.10 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)
+// swift-module-flags: -target x86_64-apple-ios12.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -Onone -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name flutter_bluetooth
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.4
 import Compression
 import CoreBluetooth
 import CoreFoundation
@@ -22,7 +22,9 @@ public let defaultDirectoryPermissions: Swift.UInt16
 public enum CompressionMethod : Swift.UInt16 {
   case none
   case deflate
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.UInt16)
+  #endif
   public typealias RawValue = Swift.UInt16
   public var rawValue: Swift.UInt16 {
     get
@@ -47,7 +49,9 @@ final public class Archive : Swift.Sequence {
     case create
     case read
     case update
+    #if compiler(>=5.3) && $NonescapableTypes
     public init?(rawValue: Swift.UInt)
+    #endif
     public typealias RawValue = Swift.UInt
     public var rawValue: Swift.UInt {
       get
@@ -55,12 +59,16 @@ final public class Archive : Swift.Sequence {
   }
   final public let url: Foundation.URL
   final public let accessMode: flutter_bluetooth.Archive.AccessMode
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(url: Foundation.URL, accessMode mode: flutter_bluetooth.Archive.AccessMode, preferredEncoding: Swift.String.Encoding? = nil)
+  #endif
   @objc deinit
   final public func makeIterator() -> Swift.AnyIterator<flutter_bluetooth.Entry>
+  #if compiler(>=5.3) && $NonescapableTypes
   final public subscript(path: Swift.String) -> flutter_bluetooth.Entry? {
     get
   }
+  #endif
   public typealias Element = flutter_bluetooth.Entry
   public typealias Iterator = Swift.AnyIterator<flutter_bluetooth.Entry>
 }
@@ -70,13 +78,23 @@ extension flutter_bluetooth.Archive {
   final public func totalUnitCountForAddingItem(at url: Foundation.URL) -> Swift.Int64
 }
 extension flutter_bluetooth.Archive {
+  #if compiler(>=5.3) && $NonescapableTypes
   final public func extract(_ entry: flutter_bluetooth.Entry, to url: Foundation.URL, bufferSize: Swift.UInt32 = defaultReadChunkSize, progress: Foundation.Progress? = nil) throws -> flutter_bluetooth.CRC32
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   final public func extract(_ entry: flutter_bluetooth.Entry, bufferSize: Swift.UInt32 = defaultReadChunkSize, progress: Foundation.Progress? = nil, consumer: (_ data: Foundation.Data) throws -> Swift.Void) throws -> flutter_bluetooth.CRC32
+  #endif
 }
 extension flutter_bluetooth.Archive {
+  #if compiler(>=5.3) && $NonescapableTypes
   final public func addEntry(with path: Swift.String, relativeTo baseURL: Foundation.URL, compressionMethod: flutter_bluetooth.CompressionMethod = .none, bufferSize: Swift.UInt32 = defaultWriteChunkSize, progress: Foundation.Progress? = nil) throws
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   final public func addEntry(with path: Swift.String, type: flutter_bluetooth.Entry.EntryType, uncompressedSize: Swift.UInt32, modificationDate: Foundation.Date = Date(), permissions: Swift.UInt16? = nil, compressionMethod: flutter_bluetooth.CompressionMethod = .none, bufferSize: Swift.UInt32 = defaultWriteChunkSize, progress: Foundation.Progress? = nil, provider: (_ position: Swift.Int, _ size: Swift.Int) throws -> Foundation.Data) throws
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   final public func remove(_ entry: flutter_bluetooth.Entry, bufferSize: Swift.UInt32 = defaultReadChunkSize, progress: Foundation.Progress? = nil) throws
+  #endif
 }
 public protocol DataConvertible {
   static func + (lhs: Foundation.Data, rhs: Self) -> Foundation.Data
@@ -117,7 +135,9 @@ extension Foundation.Data {
   case application = 4
   case softdeviceBootloader = 3
   case softdeviceBootloaderApplication = 7
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.UInt8)
+  #endif
   public typealias RawValue = Swift.UInt8
   public var rawValue: Swift.UInt8 {
     get
@@ -135,24 +155,46 @@ extension Foundation.Data {
   @objc public var parts: Swift.Int {
     @objc get
   }
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc convenience public init?(urlToZipFile: Foundation.URL)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public init?(urlToZipFile: Foundation.URL, type: flutter_bluetooth.DFUFirmwareType)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc convenience public init?(zipFile: Foundation.Data)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public init?(zipFile: Foundation.Data, type: flutter_bluetooth.DFUFirmwareType)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public init?(urlToBinOrHexFile: Foundation.URL, urlToDatFile: Foundation.URL?, type: flutter_bluetooth.DFUFirmwareType)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public init?(binFile: Foundation.Data, datFile: Foundation.Data?, type: flutter_bluetooth.DFUFirmwareType)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public init?(hexFile: Foundation.Data, datFile: Foundation.Data?, type: flutter_bluetooth.DFUFirmwareType)
+  #endif
   @objc deinit
 }
 @_inheritsConvenienceInitializers @objc open class DFUPeripheralSelector : ObjectiveC.NSObject, flutter_bluetooth.DFUPeripheralSelectorDelegate {
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc open func select(_ peripheral: CoreBluetooth.CBPeripheral, advertisementData: [Swift.String : Swift.AnyObject], RSSI: Foundation.NSNumber, hint name: Swift.String? = nil) -> Swift.Bool
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc open func filterBy(hint dfuServiceUUID: CoreBluetooth.CBUUID) -> [CoreBluetooth.CBUUID]?
+  #endif
   @objc override dynamic public init()
   @objc deinit
 }
 @objc public protocol DFUPeripheralSelectorDelegate {
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc func select(_ peripheral: CoreBluetooth.CBPeripheral, advertisementData: [Swift.String : Swift.AnyObject], RSSI: Foundation.NSNumber, hint name: Swift.String?) -> Swift.Bool
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc func filterBy(hint dfuServiceUUID: CoreBluetooth.CBUUID) -> [CoreBluetooth.CBUUID]?
+  #endif
 }
 @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc public class DFUServiceController : ObjectiveC.NSObject {
   @objc public func pause()
@@ -206,7 +248,9 @@ extension Foundation.Data {
   case unsupportedResponse = 307
   case bytesLost = 308
   case crcError = 309
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.Int)
+  #endif
   public typealias RawValue = Swift.Int
   public var rawValue: Swift.Int {
     get
@@ -222,7 +266,9 @@ extension Foundation.Data {
   case completed
   case aborted
   public func description() -> Swift.String
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.Int)
+  #endif
   public typealias RawValue = Swift.Int
   public var rawValue: Swift.Int {
     get
@@ -246,7 +292,9 @@ extension Foundation.Data {
   @objc public var enableUnsafeExperimentalButtonlessServiceInSecureDfu: Swift.Bool
   @objc public init(centralManager: CoreBluetooth.CBCentralManager, target: CoreBluetooth.CBPeripheral)
   @objc public func with(firmware file: flutter_bluetooth.DFUFirmware) -> flutter_bluetooth.DFUServiceInitiator
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func start() -> flutter_bluetooth.DFUServiceController?
+  #endif
   @objc deinit
 }
 @_hasMissingDesignatedInitializers @objc open class DFUFirmwareSize : ObjectiveC.NSObject {
@@ -266,7 +314,9 @@ public struct Entry : Swift.Equatable {
     case file
     case directory
     case symlink
+    #if compiler(>=5.3) && $NonescapableTypes
     public init?(rawValue: Swift.Int)
+    #endif
     public typealias RawValue = Swift.Int
     public var rawValue: Swift.Int {
       get
@@ -294,26 +344,44 @@ public struct Entry : Swift.Equatable {
   public static func == (lhs: flutter_bluetooth.Entry, rhs: flutter_bluetooth.Entry) -> Swift.Bool
 }
 extension Foundation.FileManager {
+  #if compiler(>=5.3) && $NonescapableTypes
   public func zipItem(at sourceURL: Foundation.URL, to destinationURL: Foundation.URL, shouldKeepParent: Swift.Bool = true, compressionMethod: flutter_bluetooth.CompressionMethod = .none, progress: Foundation.Progress? = nil) throws
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public func unzipItem(at sourceURL: Foundation.URL, to destinationURL: Foundation.URL, progress: Foundation.Progress? = nil, preferredEncoding: Swift.String.Encoding? = nil) throws
+  #endif
 }
 extension Foundation.URL {
   public func isContained(in parentDirectoryURL: Foundation.URL) -> Swift.Bool
 }
 @objc @_inheritsConvenienceInitializers public class IntelHex2BinConverter : ObjectiveC.NSObject {
+  #if compiler(>=5.3) && $NonescapableTypes
   public static func convert(_ hex: Foundation.Data, mbrSize: Swift.UInt32 = 0) -> Foundation.Data?
+  #endif
   @objc override dynamic public init()
   @objc deinit
 }
 public protocol SSCoadble : Swift.Decodable, Swift.Encodable {
+  #if compiler(>=5.3) && $NonescapableTypes
   func toDict() -> Swift.Dictionary<Swift.String, Any>?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   func toData() -> Foundation.Data?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   func toString() -> Swift.String?
+  #endif
 }
 extension flutter_bluetooth.SSCoadble {
+  #if compiler(>=5.3) && $NonescapableTypes
   public func toData() -> Foundation.Data?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public func toDict() -> Swift.Dictionary<Swift.String, Any>?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public func toString() -> Swift.String?
+  #endif
 }
 public let KeychainAccessErrorDomain: Swift.String
 public enum ItemClass {
@@ -433,87 +501,141 @@ public struct AuthenticationPolicy : Swift.OptionSet {
   public typealias RawValue = Swift.UInt
 }
 public struct Attributes {
+  #if compiler(>=5.3) && $NonescapableTypes
   public var `class`: Swift.String? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var data: Foundation.Data? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var ref: Foundation.Data? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var persistentRef: Foundation.Data? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var accessible: Swift.String? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var accessControl: Security.SecAccessControl? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var accessGroup: Swift.String? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var synchronizable: Swift.Bool? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var creationDate: Foundation.Date? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var modificationDate: Foundation.Date? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var attributeDescription: Swift.String? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var comment: Swift.String? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var creator: Swift.String? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var type: Swift.String? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var label: Swift.String? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var isInvisible: Swift.Bool? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var isNegative: Swift.Bool? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var account: Swift.String? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var service: Swift.String? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var generic: Foundation.Data? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var securityDomain: Swift.String? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var server: Swift.String? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var `protocol`: Swift.String? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var authenticationType: Swift.String? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var port: Swift.Int? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var path: Swift.String? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public subscript(key: Swift.String) -> Any? {
     get
   }
+  #endif
 }
 @_hasMissingDesignatedInitializers final public class Keychain {
   final public var itemClass: flutter_bluetooth.ItemClass {
@@ -522,9 +644,11 @@ public struct Attributes {
   final public var service: Swift.String {
     get
   }
+  #if compiler(>=5.3) && $NonescapableTypes
   final public var accessGroup: Swift.String? {
     get
   }
+  #endif
   final public var server: Foundation.URL {
     get
   }
@@ -537,39 +661,53 @@ public struct Attributes {
   final public var accessibility: flutter_bluetooth.Accessibility {
     get
   }
+  #if compiler(>=5.3) && $NonescapableTypes
   @available(iOS 8.0, macOS 10.10, *)
   @available(watchOS, unavailable)
   final public var authenticationPolicy: flutter_bluetooth.AuthenticationPolicy? {
     get
   }
+  #endif
   final public var synchronizable: Swift.Bool {
     get
   }
+  #if compiler(>=5.3) && $NonescapableTypes
   final public var label: Swift.String? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   final public var comment: Swift.String? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @available(iOS 8.0, macOS 10.10, *)
   @available(watchOS, unavailable)
   final public var authenticationPrompt: Swift.String? {
     get
   }
+  #endif
   @available(iOS 9.0, macOS 10.11, *)
   final public var authenticationUI: flutter_bluetooth.AuthenticationUI {
     get
   }
+  #if compiler(>=5.3) && $NonescapableTypes
   @available(iOS 9.0, macOS 10.11, *)
   final public var authenticationContext: LocalAuthentication.LAContext? {
     get
   }
+  #endif
   convenience public init()
   convenience public init(service: Swift.String)
   convenience public init(accessGroup: Swift.String)
   convenience public init(service: Swift.String, accessGroup: Swift.String)
+  #if compiler(>=5.3) && $NonescapableTypes
   convenience public init(server: Swift.String, protocolType: flutter_bluetooth.ProtocolType, accessGroup: Swift.String? = nil, authenticationType: flutter_bluetooth.AuthenticationType = .default)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   convenience public init(server: Foundation.URL, protocolType: flutter_bluetooth.ProtocolType, accessGroup: Swift.String? = nil, authenticationType: flutter_bluetooth.AuthenticationType = .default)
+  #endif
   final public func accessibility(_ accessibility: flutter_bluetooth.Accessibility) -> flutter_bluetooth.Keychain
   @available(iOS 8.0, macOS 10.10, *)
   @available(watchOS, unavailable)
@@ -585,27 +723,43 @@ public struct Attributes {
   final public func authenticationUI(_ authenticationUI: flutter_bluetooth.AuthenticationUI) -> flutter_bluetooth.Keychain
   @available(iOS 9.0, macOS 10.11, *)
   final public func authenticationContext(_ authenticationContext: LocalAuthentication.LAContext) -> flutter_bluetooth.Keychain
+  #if compiler(>=5.3) && $NonescapableTypes
   final public func get(_ key: Swift.String, ignoringAttributeSynchronizable: Swift.Bool = true) throws -> Swift.String?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   final public func getString(_ key: Swift.String, ignoringAttributeSynchronizable: Swift.Bool = true) throws -> Swift.String?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   final public func getData(_ key: Swift.String, ignoringAttributeSynchronizable: Swift.Bool = true) throws -> Foundation.Data?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   final public func get<T>(_ key: Swift.String, ignoringAttributeSynchronizable: Swift.Bool = true, handler: (flutter_bluetooth.Attributes?) -> T) throws -> T
+  #endif
   final public func set(_ value: Swift.String, key: Swift.String, ignoringAttributeSynchronizable: Swift.Bool = true) throws
   final public func set(_ value: Foundation.Data, key: Swift.String, ignoringAttributeSynchronizable: Swift.Bool = true) throws
+  #if compiler(>=5.3) && $NonescapableTypes
   final public subscript(key: Swift.String) -> Swift.String? {
     get
     set
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   final public subscript(string key: Swift.String) -> Swift.String? {
     get
     set
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   final public subscript(data key: Swift.String) -> Foundation.Data? {
     get
     set
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   final public subscript(attributes key: Swift.String) -> flutter_bluetooth.Attributes? {
     get
   }
+  #endif
   final public func remove(_ key: Swift.String, ignoringAttributeSynchronizable: Swift.Bool = true) throws
   final public func removeAll() throws
   final public func contains(_ key: Swift.String, withoutAuthenticationUI: Swift.Bool = false) throws -> Swift.Bool
@@ -613,20 +767,34 @@ public struct Attributes {
   final public func allKeys() -> [Swift.String]
   final public class func allItems(_ itemClass: flutter_bluetooth.ItemClass) -> [[Swift.String : Any]]
   final public func allItems() -> [[Swift.String : Any]]
+  #if compiler(>=5.3) && $NonescapableTypes
   @available(iOS 8.0, *)
   final public func getSharedPassword(_ completion: @escaping (_ account: Swift.String?, _ password: Swift.String?, _ error: (any Swift.Error)?) -> () = { account, password, error -> () in })
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @available(iOS 8.0, *)
   final public func getSharedPassword(_ account: Swift.String, completion: @escaping (_ password: Swift.String?, _ error: (any Swift.Error)?) -> () = { password, error -> () in })
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @available(iOS 8.0, *)
   final public func setSharedPassword(_ password: Swift.String, account: Swift.String, completion: @escaping (_ error: (any Swift.Error)?) -> () = { e -> () in })
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @available(iOS 8.0, *)
   final public func removeSharedPassword(_ account: Swift.String, completion: @escaping (_ error: (any Swift.Error)?) -> () = { e -> () in })
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @available(iOS 8.0, *)
   final public class func requestSharedWebCredential(_ completion: @escaping (_ credentials: [[Swift.String : Swift.String]], _ error: (any Swift.Error)?) -> () = { credentials, error -> () in })
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @available(iOS 8.0, *)
   final public class func requestSharedWebCredential(domain: Swift.String, completion: @escaping (_ credentials: [[Swift.String : Swift.String]], _ error: (any Swift.Error)?) -> () = { credentials, error -> () in })
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @available(iOS 8.0, *)
   final public class func requestSharedWebCredential(domain: Swift.String, account: Swift.String, completion: @escaping (_ credentials: [[Swift.String : Swift.String]], _ error: (any Swift.Error)?) -> () = { credentials, error -> () in })
+  #endif
   @available(iOS 8.0, *)
   final public class func generatePassword() -> Swift.String
   @objc deinit
@@ -648,7 +816,9 @@ extension flutter_bluetooth.Attributes : Swift.CustomStringConvertible, Swift.Cu
   }
 }
 extension flutter_bluetooth.ItemClass : Swift.RawRepresentable, Swift.CustomStringConvertible {
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.String)
+  #endif
   public var rawValue: Swift.String {
     get
   }
@@ -658,7 +828,9 @@ extension flutter_bluetooth.ItemClass : Swift.RawRepresentable, Swift.CustomStri
   public typealias RawValue = Swift.String
 }
 extension flutter_bluetooth.ProtocolType : Swift.RawRepresentable, Swift.CustomStringConvertible {
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.String)
+  #endif
   public var rawValue: Swift.String {
     get
   }
@@ -668,7 +840,9 @@ extension flutter_bluetooth.ProtocolType : Swift.RawRepresentable, Swift.CustomS
   public typealias RawValue = Swift.String
 }
 extension flutter_bluetooth.AuthenticationType : Swift.RawRepresentable, Swift.CustomStringConvertible {
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.String)
+  #endif
   public var rawValue: Swift.String {
     get
   }
@@ -678,7 +852,9 @@ extension flutter_bluetooth.AuthenticationType : Swift.RawRepresentable, Swift.C
   public typealias RawValue = Swift.String
 }
 extension flutter_bluetooth.Accessibility : Swift.RawRepresentable, Swift.CustomStringConvertible {
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.String)
+  #endif
   public var rawValue: Swift.String {
     get
   }
@@ -1097,7 +1273,9 @@ extension flutter_bluetooth.Status : Swift.RawRepresentable, Swift.CustomStringC
   public var description: Swift.String {
     get
   }
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Darwin.OSStatus)
+  #endif
   public typealias RawValue = Darwin.OSStatus
   public var rawValue: Darwin.OSStatus {
     get
@@ -1113,7 +1291,9 @@ extension flutter_bluetooth.Status : Foundation.CustomNSError {
   }
 }
 @_inheritsConvenienceInitializers @objc public class LegacyDFUServiceInitiator : flutter_bluetooth.DFUServiceInitiator {
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc override public func start() -> flutter_bluetooth.DFUServiceController?
+  #endif
   @objc override public init(centralManager: CoreBluetooth.CBCentralManager, target: CoreBluetooth.CBPeripheral)
   @objc deinit
 }
@@ -1125,7 +1305,9 @@ extension flutter_bluetooth.Status : Foundation.CustomNSError {
   case warning = 15
   case error = 20
   public func name() -> Swift.String
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.Int)
+  #endif
   public typealias RawValue = Swift.Int
   public var rawValue: Swift.Int {
     get
@@ -1135,20 +1317,27 @@ extension flutter_bluetooth.Status : Foundation.CustomNSError {
   @objc func logWith(_ level: flutter_bluetooth.LogLevel, message: Swift.String)
 }
 @_inheritsConvenienceInitializers @objc public class SecureDFUServiceInitiator : flutter_bluetooth.DFUServiceInitiator {
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc override public func start() -> flutter_bluetooth.DFUServiceController?
+  #endif
   @objc override public init(centralManager: CoreBluetooth.CBCentralManager, target: CoreBluetooth.CBPeripheral)
   @objc deinit
 }
 @objc @_inheritsConvenienceInitializers public class SwiftFlutterBluetoothPlugin : ObjectiveC.NSObject, Flutter.FlutterPlugin {
   @objc public static func register(with registrar: any Flutter.FlutterPluginRegistrar)
+  @objc public func detachFromEngine(for registrar: any Flutter.FlutterPluginRegistrar)
   @objc public func handle(_ call: Flutter.FlutterMethodCall, result: @escaping Flutter.FlutterResult)
   public func requestDeviceBindState(macAddress: Swift.String, completion: @escaping (Swift.Bool) -> Swift.Void)
   @objc override dynamic public init()
   @objc deinit
 }
 extension flutter_bluetooth.SwiftFlutterBluetoothPlugin : Flutter.FlutterStreamHandler {
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc dynamic public func onListen(withArguments arguments: Any?, eventSink events: @escaping Flutter.FlutterEventSink) -> Flutter.FlutterError?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc dynamic public func onCancel(withArguments arguments: Any?) -> Flutter.FlutterError?
+  #endif
 }
 extension flutter_bluetooth.CompressionMethod : Swift.Equatable {}
 extension flutter_bluetooth.CompressionMethod : Swift.Hashable {}
